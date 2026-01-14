@@ -1,5 +1,5 @@
 # Use the latest NGINX image as the base
-FROM nginx:latest
+FROM nginx:1.29.4-trixie
 
 # Because the base image uses the Ubuntu operating system,
 # `apt` commands can be used to install applications.  But
